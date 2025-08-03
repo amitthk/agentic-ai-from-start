@@ -1,0 +1,51 @@
+# Session 9: Deployment & Production Systems - Dependencies
+
+# Core dependencies for production deployment
+fastapi>=0.104.1
+uvicorn[standard]>=0.24.0
+pydantic>=2.5.0
+
+# Database and caching
+redis>=5.0.1
+sqlite3  # Built into Python
+
+# Security and authentication
+PyJWT>=2.8.0
+cryptography>=41.0.0
+python-multipart>=0.0.6
+
+# HTTP and networking
+httpx>=0.25.0
+aiohttp>=3.9.0
+requests>=2.31.0
+
+# Configuration and environment
+python-dotenv>=1.0.0
+
+# Monitoring and metrics
+prometheus-client>=0.19.0
+
+# Async and concurrency
+asyncio  # Built into Python
+threading  # Built into Python
+
+# Data processing
+json  # Built into Python
+sqlite3  # Built into Python
+dataclasses  # Built into Python (Python 3.7+)
+
+# Development and testing (optional)
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+httpx>=0.25.0  # For testing HTTP endpoints
+
+# Production WSGI server alternatives
+gunicorn>=21.2.0  # For production deployment
+hypercorn>=0.14.0  # ASGI server alternative
+
+# Optional: Container and orchestration tools
+# docker  # For containerization
+# kubernetes  # For K8s deployment
+
+# System monitoring (optional)
+psutil>=5.9.0  # For system resource monitoring
